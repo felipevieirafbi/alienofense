@@ -1,0 +1,62 @@
+# Unity (compatível com projeto na raiz ou em subpasta, ex.: unity/)
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Mm]emoryCaptures/
+**/[Rr]ecordings/
+
+# Unity Asset Store / plugins de IDE gerados
+**/Assets/AssetStoreTools*
+**/Assets/Plugins/Editor/JetBrains*
+
+# Arquivos de projeto/compilação C#, Visual Studio, Rider e VS Code
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+.vs/
+.idea/
+.vscode/
+
+# Builds, pacotes e crash logs
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.stacktrace
+crashlytics-build.properties
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Segredos e credenciais (nunca versionar)
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*secret*.json
+
+# Pacote de design original (mantido apenas localmente; conteúdo extraído em docs/design-pack/)
+chrono-coalition-design-pack.zip
