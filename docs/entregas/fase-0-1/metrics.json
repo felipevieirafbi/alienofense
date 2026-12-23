@@ -1,0 +1,48 @@
+{
+  "unity_version": "6000.7.1f1",
+  "resolution": "1280x720",
+  "load_times_ms": {
+    "CoalitionBase": 136.09,
+    "Era01_Primitiva": 135.18
+  },
+  "fps_stats_per_scene": {
+    "CoalitionBase": {
+      "avg_fps": 60.00,
+      "min_fps": 59.04,
+      "p95_frame_ms": 16.78,
+      "max_frame_ms": 16.94,
+      "sample_count": 121
+    },
+    "Era01_Primitiva": {
+      "avg_fps": 59.94,
+      "min_fps": 58.86,
+      "p95_frame_ms": 16.76,
+      "max_frame_ms": 16.99,
+      "sample_count": 120
+    }
+  },
+  "memory_profile_per_scene": {
+    "CoalitionBase": {
+      "total_allocated_mb": 404.69,
+      "total_reserved_mb": 544.38,
+      "mono_used_mb": 7.58,
+      "gc_managed_mb": 7.58,
+      "gc_gen0_delta": 0
+    },
+    "Era01_Primitiva": {
+      "total_allocated_mb": 451.44,
+      "total_reserved_mb": 804.44,
+      "mono_used_mb": 8.06,
+      "gc_managed_mb": 8.06,
+      "gc_gen0_delta": 0
+    }
+  },
+  "screenshots": ["01-menu-inicial.png", "02-menu-personagens.png", "03-menu-configuracoes.png", "04-base-coalizao-visao-geral.png", "05-base-com-joystick-mobile.png", "06-era-01-entrada-corredor.png", "07-era-01-meio-evento-t2.png", "08-era-01-gargalo-arena.png"],
+  "frame_count": 909,
+  "gate_triggered_naturally": true,
+  "return_to_base_ok": true,
+  "era1_max_y": 1.58,
+  "telemetry_log_file": "session-38f37ca8-6a50-4859-8d01-714fe4681e68.jsonl",
+  "telemetry_events_written": 5,
+  "telemetry_dropped_events": 0
+}

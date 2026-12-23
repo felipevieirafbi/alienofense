@@ -56,3 +56,24 @@
 | `AGENTS-snippet.md` | `10156c9aa4e468ce27fa5603e6fb267a7d83ea162432d0eda66a63f6c59112e4` |
 | `LICENSE-mattpocock-skills.txt` | `0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5` |
 | `README-INSTALACAO.md` | `23b464d9c55f4039dbc392d3bc9895df007264059084f30636bfc546ab4ffa64` |
+
+---
+
+# Adição (22/12/2026) — Skills Seletivas Unity + Skills Próprias do Projeto
+
+## `gamedev-skills/awesome-gamedev-agent-skills` (seletivo — 8 de ~82)
+- Origem: https://github.com/gamedev-skills/awesome-gamedev-agent-skills
+- Commit fixo: `2edd54a2af7234030770e862b155057df79988be` (`2026-12-20T21:23:05Z`)
+- Skills instaladas em `.agents/skills/`: `unity-animation`, `unity-build-pipeline`, `unity-build-size`, `unity-csharp-scripting`, `unity-input-system`, `unity-navmesh`, `unity-physics`, `unity-scriptableobjects`.
+- Deliberadamente fora: `unity-tilemap-2d` e todas as skills de Godot/Unreal/Web/Roblox/gêneros/workflows duplicados.
+
+## Skills Próprias do Projeto (PT-BR)
+- `.agents/skills/meshy-hero-pipeline/SKILL.md` — orçamento e aprovação peça a peça, expiração de 3 dias da API (baixar FBX na mesma sessão), gemas travadas e Git LFS.
+- `.agents/skills/draft-balance/SKILL.md` — balanceamento do Draft 1-de-3, torres/ondas via `ScriptableObject`, EditMode e telemetria local.
+- `.agents/skills/mobile-perf-gate/SKILL.md` — portão URP mobile-first (`0.8` scale, `MSAA 1x`, `60 FPS`), `Profile Analyzer`, `Memory Profiler`, UI Toolkit primário.
+- `.agents/skills/screenshot-review/SKILL.md` — auditoria visual contra a Bíblia v3.4 (`logo-v3-04.png`, 6 gemas cor+forma+P&B, zero strings técnicas/HUD overlap).
+- `.agents/skills/build-release/SKILL.md` — um editor/um dono, `unity test`, smoke builds Windows + Android APK, Git LFS/Force Text, sem commit/push autônomo.
+
+## Plugin Oficial Unity no Antigravity
+- Origem: https://github.com/Unity-Technologies/unity-agent-plugin
+- Instalado via `agy plugin install`: `unity` (`0.1.12-beta`, `enabled`), skill `using-unity` (38 referências oficiais) + regra `AGENTS`.

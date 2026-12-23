@@ -1,6 +1,7 @@
 # Unity (compatível com projeto na raiz ou em subpasta, ex.: unity/)
 **/[Ll]ibrary/
 **/[Tt]emp/
+**/.utmp/
 **/[Oo]bj/
 **/[Bb]uild/
 **/[Bb]uilds/
@@ -57,6 +58,10 @@ Desktop.ini
 *.key
 *credentials*.json
 *secret*.json
+*.keystore
+*.jks
+*.p12
+*.pfx
 
 # Pacote de design original (mantido apenas localmente; conteúdo extraído em docs/design-pack/)
 chrono-coalition-design-pack.zip

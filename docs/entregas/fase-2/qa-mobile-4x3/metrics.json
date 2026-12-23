@@ -1,0 +1,42 @@
+{
+  "unity_version": "6000.7.1f1",
+  "resolution": "1024x768",
+  "aspect_ratio": 1.33,
+  "load_times_ms": {
+    "CoalitionBase": 114.06,
+    "Era01_Primitiva": 141.37
+  },
+  "fps_stats_per_scene": {
+    "CoalitionBase": {
+      "avg_fps": 59.91,
+      "min_fps": 59.15,
+      "p95_frame_ms": 16.80,
+      "max_frame_ms": 16.91,
+      "sample_count": 90
+    },
+    "Era01_Primitiva": {
+      "avg_fps": 59.83,
+      "min_fps": 56.85,
+      "p95_frame_ms": 16.95,
+      "max_frame_ms": 17.59,
+      "sample_count": 90
+    }
+  },
+  "memory_profile_per_scene": {
+    "CoalitionBase": {
+      "total_allocated_mb": 390.09,
+      "total_reserved_mb": 544.38,
+      "mono_used_mb": 6.73,
+      "gc_managed_mb": 6.73,
+      "gc_gen0_delta": 0
+    },
+    "Era01_Primitiva": {
+      "total_allocated_mb": 399.59,
+      "total_reserved_mb": 544.38,
+      "mono_used_mb": 7.31,
+      "gc_managed_mb": 7.31,
+      "gc_gen0_delta": 0
+    }
+  },
+  "screenshots": ["01-base-mobile-hud.png", "03-era1-draft-mobile.png", "02-era1-combate-mobile-hud.png", "04-era1-vitoria-mobile.png"]
+}

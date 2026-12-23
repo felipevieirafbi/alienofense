@@ -1,27 +1,19 @@
 # AGENTS.md — CHRONO COALITION (`C:\AlienOffense`)
 
-Contexto do projeto e regras gerais: ver `docs/design-pack/briefing-antigravity.md`.
-Estrutura documental: `docs/design-pack/` (design base), `docs/specs/`, `docs/tickets/`, `docs/adr/`, `docs/handoffs/`, `docs/agents/`.
+Contexto e design base: `docs/design-pack/briefing-antigravity.md`. Estrutura: `docs/design-pack/`, `docs/specs/`, `docs/tickets/`, `docs/adr/`, `docs/handoffs/`, `docs/agents/`.
 
-## Agent skills
+## Regras invioláveis do projeto
+1. **Bíblia v3.4 manda:** referência visual, de lore e de mapa máxima (`logo-v3-04.png` oficial, 6 gemas `12h→10h` travadas). Desvio precisa ser sinalizado, nunca inventado.
+2. **Portão por fase com avaliação do Felipe:** toda entrega sai `PROVISÓRIA` até aprovação explícita antes da próxima fase.
+3. **Um editor / um dono:** **batchmode falha se o Unity Editor estiver aberto** (`Temp/UnityLockfile`). Fechar o Editor antes de rodar `unity test`, `unity build` ou `-batchmode`. Manter **apenas 1 MCP Unity oficial** (`unity`, aprovação **`Ask`** — nunca auto-aprovar `eval`/`delete`/`package`).
+4. **UI Toolkit é primário** para telas e HUDs novos (`uGUI` apenas world-space). Mobile-first (`URP Mobile_RPAsset`), PC como espelho.
+5. **Zero Meshy sem aprovação peça a peça:** consultar saldo antes, apresentar custo em créditos e aguardar OK do Felipe. Assets da API Meshy **expiram em 3 dias** — baixar `.fbx` para `Assets/Art/Models/` na mesma sessão, sempre.
+6. **Sem commit, push, publicação, gasto ou envio externo sem ordem explícita do Felipe.** Nunca ler, copiar ou expor `.env`, chaves, senhas, keystores ou PII.
+7. Idioma: PT-BR em conversa, docs, ADRs, specs e tickets. Referências de outros jogos: apenas mecânica (zero asset/nome/texto de terceiros).
 
-Skills locais em `.agents/skills/` (Tier A adaptado de github.com/mattpocock/skills, commit fixo — ver `docs/agents/skills-manifest.md`). Carregar a skill pelo caminho do arquivo quando a tarefa casar com ela:
-
-- Decisão/design em aberto → `grilling`; fechando design com registro → `grill-with-docs` + `domain-modeling` (glossário em `GLOSSARY.md`, ADRs em `docs/adr/`, tudo em PT-BR).
-- Decisão que depende de outra pessoa → `to-questionnaire`.
-- Conversa fechada virando documento → `to-spec` (salva em `docs/specs/`).
-- Spec/planos virando trabalho → `to-tickets` (um arquivo por ticket em `docs/tickets/`, dependências explícitas).
-- Implementar lógica testável → `tdd` nas costuras combinadas (Unity EditMode para lógica pura; sensação/diversão é playtest).
-- Bug difícil ou regressão de performance → `diagnosing-bugs` (redigir segredos sempre).
-- Revisar diff antes de commit → `code-review` em dois eixos: padrões e fidelidade à spec.
-- Pergunta de design que só jogando responde → `prototype` (cena greybox descartável em `Assets/Prototypes/`).
-- Passagem entre agentes/sessões → `handoff` em `docs/handoffs/`.
-- Vocabulário de arquitetura/módulos → `codebase-design` (referência, não sessão).
-
-### Regras que valem acima de qualquer skill
-1. **Nada de commit, push, publicação em tracker, gasto ou envio externo sem aprovação explícita do Felipe.** Skill nenhuma autoriza isso.
-2. Nunca ler, copiar ou expor `.env`, chaves, senhas, certificados ou qualquer segredo. Em diagnóstico, redigir antes de mostrar.
-3. Entrevista, glossário, ADRs, specs e tickets em PT-BR, salvo pedido contrário.
-4. Economia de cota: rodadas enxutas, subagente paralelo só quando o ganho justificar; modelo do Antigravity é o que o Felipe escolher para o projeto (padrão: Orchestrator Neon High).
-5. Referências a outros jogos são inspiração de mecânica: nada de nome, personagem, arte, texto ou asset de terceiros no repo.
-6. Atualização das skills é manual: baixar o commit novo, revisar o diff com o Brainiac e só então substituir. Sem auto-update e sem instalador.
+## Skills em `.agents/skills/` (manifest em `docs/agents/skills-manifest.md`)
+- **Processo/Design (Tier A adaptado, `mattpocock/skills`):** `grilling`, `grill-with-docs`, `domain-modeling`, `to-questionnaire`, `to-spec`, `to-tickets`, `tdd`, `diagnosing-bugs`, `code-review`, `prototype`, `handoff`, `codebase-design`.
+- **Unity seletivo (`gamedev-skills/awesome-gamedev-agent-skills`):** `unity-animation`, `unity-build-pipeline`, `unity-build-size`, `unity-csharp-scripting`, `unity-input-system`, `unity-navmesh`, `unity-physics`, `unity-scriptableobjects`.
+- **Próprias do projeto:** `meshy-hero-pipeline`, `draft-balance`, `mobile-perf-gate`, `screenshot-review`, `build-release`.
+- **Plugin oficial Unity (`unity`):** `using-unity` (referências de CLI, Pipeline, UI Toolkit, NavMesh, URP, Profiler).
+- Atualização de skills é manual (revisar diff antes de substituir; sem auto-update).

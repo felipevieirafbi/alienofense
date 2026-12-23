@@ -1,0 +1,24 @@
+{
+  "name": "ChronoCoalition.Tests.PlayMode",
+  "rootNamespace": "ChronoCoalition.Tests.PlayMode",
+  "references": [
+    "ChronoCoalition.Core",
+    "ChronoCoalition.Runtime",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner"
+  ],
+  "optionalUnityReferences": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

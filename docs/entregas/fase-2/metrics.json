@@ -1,0 +1,52 @@
+{
+  "unity_version": "6000.7.1f1",
+  "resolution": "1280x720",
+  "load_times_ms": {
+    "CoalitionBase": 126.69,
+    "Era01_Primitiva": 137.06
+  },
+  "fps_stats_per_scene": {
+    "CoalitionBase": {
+      "avg_fps": 60.00,
+      "min_fps": 56.67,
+      "p95_frame_ms": 16.85,
+      "max_frame_ms": 17.65,
+      "sample_count": 120
+    },
+    "Era01_Primitiva": {
+      "avg_fps": 59.91,
+      "min_fps": 55.66,
+      "p95_frame_ms": 16.82,
+      "max_frame_ms": 17.96,
+      "sample_count": 120
+    }
+  },
+  "memory_profile_per_scene": {
+    "CoalitionBase": {
+      "total_allocated_mb": 394.41,
+      "total_reserved_mb": 542.38,
+      "mono_used_mb": 7.14,
+      "gc_managed_mb": 7.14,
+      "gc_gen0_delta": 0
+    },
+    "Era01_Primitiva": {
+      "total_allocated_mb": 429.09,
+      "total_reserved_mb": 544.38,
+      "mono_used_mb": 7.55,
+      "gc_managed_mb": 7.55,
+      "gc_gen0_delta": 1
+    }
+  },
+  "screenshots": ["01-combate-era1.png", "02-draft-1-de-3.png", "03-vitoria-era1.png", "04-derrota-era1.png"],
+  "frame_count": 532,
+  "gate_triggered_naturally": true,
+  "towers_destroyed_in_victory_run": 3,
+  "enemies_killed_in_victory_run": 15,
+  "drafts_picked_in_victory_run": 2,
+  "victory_reached": true,
+  "defeat_reached": true,
+  "return_to_base_ok": true,
+  "telemetry_log_file": "session-c6ef0992-a84b-4e62-81d4-ffa41c50294a.jsonl",
+  "telemetry_events_written": 36,
+  "telemetry_dropped_events": 0
+}

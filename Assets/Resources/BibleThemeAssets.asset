@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af1962741990fe448b7179b60bb0c2c8, type: 3}
+  m_Name: BibleThemeAssets
+  m_EditorClassIdentifier: ChronoCoalition.Runtime::ChronoCoalition.Runtime.BibleThemeAssets
+  LogoOfficial: {fileID: 21300000, guid: f3443e21a66417b4db6a278114f0bbca, type: 3}
+  KeyArtNoLogo: {fileID: 21300000, guid: db7f789a7564b1148aad556998246a1c, type: 3}
+  GemSprites:
+  - {fileID: 21300000, guid: 805085498345b8a41839bc3bd8f035ca, type: 3}
+  - {fileID: 21300000, guid: f86718b58f066c04186134e7c6770279, type: 3}
+  - {fileID: 21300000, guid: 75ce0cdc4f76b074580ead5d00c27939, type: 3}
+  - {fileID: 21300000, guid: 95777afdc59b4ce40ace5aa078d760d6, type: 3}
+  - {fileID: 21300000, guid: ef22e17c0622d304ca3b600cc6479a35, type: 3}
+  - {fileID: 21300000, guid: 84486f85831ea954d8691bdd5f674466, type: 3}
+  PanelFrameSprite: {fileID: 21300000, guid: e8d1a869e88ac544287d3e275426e52f, type: 3}
+  ButtonSprite: {fileID: 21300000, guid: 599761ed89ad4224ba9434b0b2a879b6, type: 3}
+  ButtonObsidianGoldSprite: {fileID: 21300000, guid: 144cebc4576cdb84ea96560db8c2e2b7, type: 3}
+  ButtonPrimaryGoldSprite: {fileID: 21300000, guid: 5ea13de276521584caab1105f426b715, type: 3}
+  BadgePillSprite: {fileID: 21300000, guid: e51d57ee37d2fe9488a6ea28109fb479, type: 3}
+  CircleSprite: {fileID: 21300000, guid: 337dbcaf703e95f4abb95818a970b07d, type: 3}
+  HeroPortraits:
+  - {fileID: 21300000, guid: db38c1873beb52d4998e646257eb9110, type: 3}
+  - {fileID: 21300000, guid: bf8787ac5c7fe1e4183ccc3bba9ec7f0, type: 3}
+  - {fileID: 21300000, guid: cf0fde44fae220245aa7f3d84ba460d5, type: 3}
+  - {fileID: 21300000, guid: e1f5cd3da36d9a64d996cf257fcb9b3d, type: 3}
+  - {fileID: 21300000, guid: f72ba5ebe06e2d24bb512895d599536b, type: 3}
+  - {fileID: 21300000, guid: 6f1a2c6185c7d524ab0bffab7b35cc75, type: 3}
+  DisplayFont: {fileID: 11400000, guid: 214cc73a130560f4c91e2666a5625886, type: 2}
+  BodyFont: {fileID: 11400000, guid: 15823a32e3ae5d540a3074fd58720f35, type: 2}

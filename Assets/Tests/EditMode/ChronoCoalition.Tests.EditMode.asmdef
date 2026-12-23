@@ -1,0 +1,26 @@
+{
+  "name": "ChronoCoalition.Tests.EditMode",
+  "rootNamespace": "ChronoCoalition.Tests.EditMode",
+  "references": [
+    "ChronoCoalition.Core",
+    "ChronoCoalition.Runtime",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner"
+  ],
+  "optionalUnityReferences": [],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -14,6 +14,11 @@
 *.asmref text eol=lf
 *.uxml text eol=lf
 *.uss text eol=lf
+*.shadergraph text eol=lf
+*.shadersubgraph text eol=lf
+*.compute text eol=lf
+*.inputactions text eol=lf
+*.spriteatlasv2 text eol=lf
 *.sh text eol=lf
 
 # Scripts Windows (CRLF)
